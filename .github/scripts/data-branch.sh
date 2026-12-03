@@ -18,12 +18,14 @@ set -euo pipefail
 BRANCH=data
 DIR=state
 STATE_PATHS=(data REPORT.md PREDICTIONS.md)
+# actions/checkout clones with a narrow refspec, so name the tracking ref.
+REFSPEC="+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
 
 git config --global user.name "lottery-guru-bot"
 git config --global user.email "actions@users.noreply.github.com"
 
 setup() {
-  if git fetch --quiet origin "$BRANCH"; then
+  if git fetch --quiet origin "$REFSPEC"; then
     git worktree add -B "$BRANCH" "$DIR" "origin/$BRANCH"
     return
   fi
@@ -66,7 +68,7 @@ publish() {
 
   # Push if the branch is new or we are ahead of it.
   for attempt in 1 2 3; do
-    if git fetch --quiet origin "$BRANCH" 2>/dev/null \
+    if git fetch --quiet origin "$REFSPEC" 2>/dev/null \
       && [ "$(git rev-parse HEAD)" = "$(git rev-parse "origin/$BRANCH")" ]; then
       echo "data branch up to date"
       return 0
