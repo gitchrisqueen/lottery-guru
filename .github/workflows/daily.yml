@@ -84,4 +84,5 @@ jobs:
 
       - name: Commit results
         if: always()
-        run: bash .github/scripts/data-branch.sh publish "Daily loop: $(date -u +%F)"
+        run: |
+          bash .github/scripts/data-branch.sh publish "Daily loop: $(date -u +%F)"
