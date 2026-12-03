@@ -23,6 +23,7 @@ concurrency:
 jobs:
   backfill:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
@@ -33,15 +34,23 @@ jobs:
       - name: Install
         run: pip install -e .
 
+      # Bot output lives on the `data` branch, checked out into ./state, so
+      # main can require pull requests. CLI steps run with
+      # `working-directory: state`; the code is installed from this checkout.
+      - name: Check out the data branch
+        run: bash .github/scripts/data-branch.sh setup
+
       # Each game's fetch soft-fails independently, so a single bad feed shows
       # up as a WARNING line here rather than losing the whole backfill.
       - name: Pull history
         env:
           SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}
+        working-directory: state
         run: lottery-guru pull --limit ${{ inputs.limit }}
 
       - name: Summarize what landed
         if: always()
+        working-directory: state
         run: |
           python - <<'EOF'
           import glob, json
@@ -55,22 +64,4 @@ jobs:
 
       - name: Commit results
         if: always()
-        run: |
-          git config user.name "lottery-guru-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add data/
-          if git diff --cached --quiet; then
-            echo "No changes to commit"
-          else
-            git commit -m "Backfill draw history (limit ${{ inputs.limit }})"
-            # A deep backfill runs for the better part of an hour, so main can
-            # move underneath it. Rebase onto whatever landed instead of
-            # losing the run's work to a rejected non-fast-forward push.
-            for attempt in 1 2 3; do
-              git pull --rebase --autostash && git push && exit 0
-              echo "push attempt $attempt failed; retrying"
-              sleep 5
-            done
-            echo "could not push after 3 attempts" >&2
-            exit 1
-          fi
+        run: bash .github/scripts/data-branch.sh publish "Backfill draw history (limit ${{ inputs.limit }})" data
