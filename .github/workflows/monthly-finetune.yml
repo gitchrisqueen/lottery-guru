@@ -36,36 +36,27 @@ jobs:
       - name: Install
         run: pip install -e .
 
+      # Bot output lives on the `data` branch, checked out into ./state, so
+      # main can require pull requests. CLI steps run with
+      # `working-directory: state`; the code is installed from this checkout.
+      - name: Check out the data branch
+        run: bash .github/scripts/data-branch.sh setup
+
       - name: Export time-ordered train/valid/test JSONL
+        working-directory: state
         run: lottery-guru finetune export --max-per-game ${{ inputs.max_per_game || '500' }}
 
       - name: Fine-tune on Fireworks (serverless LoRA)
         env:
           FIREWORKS_API_KEY: ${{ secrets.FIREWORKS_API_KEY }}
           FIREWORKS_ACCOUNT_ID: ${{ secrets.FIREWORKS_ACCOUNT_ID }}
+        working-directory: state
         run: >
           lottery-guru finetune train --provider fireworks
           --min-scored-days ${{ inputs.force && '0' || '60' }}
 
       - name: Commit tuned-model record
-        run: |
-          git config user.name "lottery-guru-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add data/finetune/
-          if git diff --cached --quiet; then
-            echo "No changes to commit"
-          else
-            git commit -m "Monthly fine-tune: $(date -u +%F)"
-            # Training runs long; rebase rather than lose the tuned-model
-            # record to a rejected non-fast-forward push.
-            for attempt in 1 2 3; do
-              git pull --rebase --autostash && git push && exit 0
-              echo "push attempt $attempt failed; retrying"
-              sleep 5
-            done
-            echo "could not push after 3 attempts" >&2
-            exit 1
-          fi
+        run: bash .github/scripts/data-branch.sh publish "Monthly fine-tune: $(date -u +%F)" data/finetune
 
       # First tuned predictions land the same day instead of waiting for the
       # next daily loop; predict() is idempotent, so only llm-tuned rows are new.
@@ -74,6 +65,7 @@ jobs:
           FIREWORKS_API_KEY: ${{ secrets.FIREWORKS_API_KEY }}
           FIREWORKS_ACCOUNT_ID: ${{ secrets.FIREWORKS_ACCOUNT_ID }}
           OLLAMA_API_KEY: ${{ secrets.OLLAMA_API_KEY }}
+        working-directory: state
         run: |
           lottery-guru predict
           lottery-guru report
@@ -85,21 +77,9 @@ jobs:
         env:
           FIREWORKS_API_KEY: ${{ secrets.FIREWORKS_API_KEY }}
           FIREWORKS_ACCOUNT_ID: ${{ secrets.FIREWORKS_ACCOUNT_ID }}
+        working-directory: state
         run: lottery-guru finetune teardown
 
       - name: Commit predictions and report
         if: always()
-        run: |
-          git add data/ REPORT.md PREDICTIONS.md README.md
-          if git diff --cached --quiet; then
-            echo "No changes to commit"
-          else
-            git commit -m "Tuned-model predictions: $(date -u +%F)"
-            for attempt in 1 2 3; do
-              git pull --rebase --autostash && git push && exit 0
-              echo "push attempt $attempt failed; retrying"
-              sleep 5
-            done
-            echo "could not push after 3 attempts" >&2
-            exit 1
-          fi
+        run: bash .github/scripts/data-branch.sh publish "Tuned-model predictions: $(date -u +%F)"

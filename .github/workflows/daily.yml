@@ -16,6 +16,7 @@ concurrency:
 jobs:
   daily:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -25,6 +26,12 @@ jobs:
 
       - name: Install
         run: pip install -e ".[llm]"
+
+      # Bot output lives on the `data` branch, checked out into ./state, so
+      # main can require pull requests. CLI steps run with
+      # `working-directory: state`; the code is installed from this checkout.
+      - name: Check out the data branch
+        run: bash .github/scripts/data-branch.sh setup
 
       # The tuned arm needs an on-demand GPU deployment (Fireworks does not
       # serve LoRA fine-tunes serverlessly). It is brought up for the daily
@@ -42,6 +49,7 @@ jobs:
         env:
           FIREWORKS_API_KEY: ${{ secrets.FIREWORKS_API_KEY }}
           FIREWORKS_ACCOUNT_ID: ${{ secrets.FIREWORKS_ACCOUNT_ID }}
+        working-directory: state
         run: lottery-guru finetune deploy --only-if-drawings tuned
 
       - name: Pull results, score, predict, report
@@ -51,6 +59,7 @@ jobs:
           FIREWORKS_API_KEY: ${{ secrets.FIREWORKS_API_KEY }}
           FIREWORKS_ACCOUNT_ID: ${{ secrets.FIREWORKS_ACCOUNT_ID }}
           SOCRATA_APP_TOKEN: ${{ secrets.SOCRATA_APP_TOKEN }}
+        working-directory: state
         run: lottery-guru daily
 
       # always() — a leaked deployment bills GPU time indefinitely, so this
@@ -60,6 +69,7 @@ jobs:
         env:
           FIREWORKS_API_KEY: ${{ secrets.FIREWORKS_API_KEY }}
           FIREWORKS_ACCOUNT_ID: ${{ secrets.FIREWORKS_ACCOUNT_ID }}
+        working-directory: state
         run: lottery-guru finetune teardown
 
       # After teardown, so the session's full GPU lifetime is on record.
@@ -69,25 +79,9 @@ jobs:
         env:
           FIREWORKS_API_KEY: ${{ secrets.FIREWORKS_API_KEY }}
           FIREWORKS_ACCOUNT_ID: ${{ secrets.FIREWORKS_ACCOUNT_ID }}
+        working-directory: state
         run: lottery-guru usage --days 2
 
       - name: Commit results
         if: always()
-        run: |
-          git config user.name "lottery-guru-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add data/ REPORT.md PREDICTIONS.md README.md
-          if git diff --cached --quiet; then
-            echo "No changes to commit"
-          else
-            git commit -m "Daily loop: $(date -u +%F)"
-            # The loop can outlast a merge to main; rebase rather than lose
-            # the run's results to a rejected non-fast-forward push.
-            for attempt in 1 2 3; do
-              git pull --rebase --autostash && git push && exit 0
-              echo "push attempt $attempt failed; retrying"
-              sleep 5
-            done
-            echo "could not push after 3 attempts" >&2
-            exit 1
-          fi
+        run: bash .github/scripts/data-branch.sh publish "Daily loop: $(date -u +%F)"

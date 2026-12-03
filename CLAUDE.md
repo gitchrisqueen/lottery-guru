@@ -46,7 +46,10 @@ lottery-guru finetune deploy [--only-if-drawings jackpot] | teardown   # tuned-m
   (`florida.py`: files.floridalottery.com/exptkt/*.pdf, mirror failover,
   date-anchored regex parsing — Florida has no open-data portal), TX CSV
   cross-check, JSON storage under `data/` (**git is the database**; raw draws,
-  predictions, and evaluations are committed by the daily workflow). Each
+  predictions, and evaluations are committed by the daily workflow **to the
+  `data` branch**, never to `main`: workflows check it out into `./state` via
+  `.github/scripts/data-branch.sh` and run the CLI there, so `main` can require
+  PRs. `data/`, `REPORT.md` and `PREDICTIONS.md` exist only on `data`). Each
   game's pull soft-fails independently — one bad feed never blocks the loop.
 - `src/lottery_guru/strategies/` — each strategy is `(predict_fn, applicable_fn)`
   in `REGISTRY`. The LLM arm (`llm.py`) is provider-pluggable: Ollama

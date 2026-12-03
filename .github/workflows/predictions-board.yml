@@ -17,10 +17,11 @@ concurrency:
 jobs:
   board:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main  # workflow_run checks out the default SHA; we want the daily commit
+          ref: main  # workflow_run checks out the trigger-time SHA; we want current code
 
       - uses: actions/setup-python@v5
         with:
@@ -29,18 +30,15 @@ jobs:
       - name: Install
         run: pip install -e .
 
+      # Bot output lives on the `data` branch, checked out into ./state, so
+      # main can require pull requests. CLI steps run with
+      # `working-directory: state`; the code is installed from this checkout.
+      - name: Check out the data branch
+        run: bash .github/scripts/data-branch.sh setup
+
       - name: Render prediction board
+        working-directory: state
         run: lottery-guru board
 
       - name: Commit board
-        run: |
-          git config user.name "lottery-guru-bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add PREDICTIONS.md README.md
-          if git diff --cached --quiet; then
-            echo "Board already up to date"
-          else
-            git commit -m "Update predictions board: $(date -u +%F)"
-            git pull --rebase --autostash
-            git push
-          fi
+        run: bash .github/scripts/data-branch.sh publish "Update predictions board: $(date -u +%F)" PREDICTIONS.md

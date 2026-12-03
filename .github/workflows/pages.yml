@@ -3,8 +3,8 @@ name: Deploy dashboard to GitHub Pages
 on:
   # Chained off the LAST stage of the daily commit chain
   # (daily.yml -> predictions-board.yml -> here), so it fires exactly once
-  # per daily cycle, after the final commit has landed. A push-path trigger
-  # would double-fire (both upstream workflows push to main) and race.
+  # per daily cycle, after the final commit has landed on the data branch.
+  # A push-path trigger would double-fire and race.
   workflow_run:
     workflows: ["Publish predictions board"]
     types: [completed]
@@ -23,6 +23,7 @@ concurrency:
 
 jobs:
   build:
+    timeout-minutes: 15
     # Skip deploys triggered by a failed/cancelled upstream run — the site
     # would reflect newer data/ than the board commit that never landed.
     # Manual dispatch always runs.
@@ -31,9 +32,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # workflow_run checks out the trigger-time SHA; we want the
-          # just-pushed commit on main. Manual dispatch builds the branch it
-          # was dispatched from, so the site can be tested pre-merge.
+          # Code comes from main (data no longer lives there; see the data
+          # branch step below). Manual dispatch builds the branch it was
+          # dispatched from, so the site can be tested pre-merge.
           ref: ${{ github.event_name == 'workflow_dispatch' && github.ref || 'main' }}
 
       - uses: actions/setup-python@v5
@@ -43,8 +44,14 @@ jobs:
       - name: Install
         run: pip install -e .
 
+      # Bot output lives on the `data` branch, checked out into ./state, so
+      # main can require pull requests. the site is built from it; the code is installed from this checkout.
+      - name: Check out the data branch
+        run: bash .github/scripts/data-branch.sh setup
+
       - name: Build static dashboard
-        run: lottery-guru site --out dist/
+        working-directory: state
+        run: lottery-guru site --out "$GITHUB_WORKSPACE/dist"
 
       # enablement: true turns Pages on (source: GitHub Actions) if it isn't
       # already, so the very first run doesn't fail on an unconfigured repo.
@@ -59,6 +66,7 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
