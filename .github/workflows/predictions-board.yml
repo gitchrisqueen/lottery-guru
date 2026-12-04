@@ -41,4 +41,5 @@ jobs:
         run: lottery-guru board
 
       - name: Commit board
-        run: bash .github/scripts/data-branch.sh publish "Update predictions board: $(date -u +%F)" PREDICTIONS.md
+        run: |
+          bash .github/scripts/data-branch.sh publish "Update predictions board: $(date -u +%F)" PREDICTIONS.md
