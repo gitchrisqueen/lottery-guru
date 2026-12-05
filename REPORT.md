@@ -1,6 +1,6 @@
 # Lottery Guru — Strategy Leaderboard
 
-_Generated 2026-12-04 10:29 UTC. Null hypothesis: no strategy beats chance. A strategy is only interesting if |z| stays large as n grows — expect them all to converge to z ≈ 0. Arms with fewer than 50 scored draws are marked `(n<50, not yet interpretable)`: their z and p are printed for completeness but are too noisy to read as evidence either way._
+_Generated 2026-12-05 10:28 UTC. Null hypothesis: no strategy beats chance. A strategy is only interesting if |z| stays large as n grows — expect them all to converge to z ≈ 0. Arms with fewer than 50 scored draws are marked `(n<50, not yet interpretable)`: their z and p are printed for completeness but are too noisy to read as evidence either way._
 
 ## Powerball
 
@@ -32,23 +32,23 @@ Null expectation: 0.3571 matches per prediction.
 
 | Strategy | n | Observed | Expected | z | p | Straights |
 |---|---|---|---|---|---|---|
-| benford _(n<50, not yet interpretable)_ | 33 | 20 | 11.786 | _2.558_ | _0.0105_ | 0 |
-| cold _(n<50, not yet interpretable)_ | 38 | 18 | 13.571 | _1.285_ | _0.1987_ | 0 |
-| birthday _(n<50, not yet interpretable)_ | 33 | 15 | 11.786 | _1.001_ | _0.3168_ | 0 |
-| skiphit _(n<50, not yet interpretable)_ | 33 | 13 | 11.786 | _0.378_ | _0.7053_ | 0 |
-| balanced _(n<50, not yet interpretable)_ | 33 | 13 | 11.786 | _0.378_ | _0.7053_ | 0 |
+| benford _(n<50, not yet interpretable)_ | 34 | 20 | 12.143 | _2.411_ | _0.0159_ | 0 |
+| cold _(n<50, not yet interpretable)_ | 39 | 19 | 13.929 | _1.453_ | _0.1463_ | 0 |
+| birthday _(n<50, not yet interpretable)_ | 34 | 15 | 12.143 | _0.877_ | _0.3807_ | 0 |
+| highest-frequency _(n<50, not yet interpretable)_ | 36 | 15 | 12.857 | _0.639_ | _0.5228_ | 0 |
+| skiphit _(n<50, not yet interpretable)_ | 34 | 14 | 12.143 | _0.57_ | _0.5688_ | 0 |
 | llm-tuned _(n<50, not yet interpretable)_ | 7 | 3 | 2.5 | _0.338_ | _0.7353_ | 0 |
-| highest-frequency _(n<50, not yet interpretable)_ | 35 | 12 | 12.5 | _-0.151_ | _0.8798_ | 0 |
-| numerology _(n<50, not yet interpretable)_ | 33 | 11 | 11.786 | _-0.245_ | _0.8067_ | 0 |
-| random _(n<50, not yet interpretable)_ | 38 | 12 | 13.571 | _-0.456_ | _0.6483_ | 0 |
-| moonphase _(n<50, not yet interpretable)_ | 33 | 10 | 11.786 | _-0.556_ | _0.5781_ | 0 |
-| delta _(n<50, not yet interpretable)_ | 38 | 11 | 13.571 | _-0.746_ | _0.4555_ | 0 |
-| persistent _(n<50, not yet interpretable)_ | 33 | 9 | 11.786 | _-0.868_ | _0.3856_ | 0 |
-| llm-fewshot _(n<50, not yet interpretable)_ | 37 | 10 | 13.214 | _-0.945_ | _0.3444_ | 0 |
-| unpopular _(n<50, not yet interpretable)_ | 38 | 10 | 13.571 | _-1.037_ | _0.2999_ | 0 |
-| hot _(n<50, not yet interpretable)_ | 38 | 10 | 13.571 | _-1.037_ | _0.2999_ | 0 |
-| antibalanced _(n<50, not yet interpretable)_ | 33 | 8 | 11.786 | _-1.179_ | _0.2384_ | 0 |
-| contrarian _(n<50, not yet interpretable)_ | 33 | 6 | 11.786 | _-1.802_ | _0.0716_ | 0 |
+| balanced _(n<50, not yet interpretable)_ | 34 | 13 | 12.143 | _0.263_ | _0.7926_ | 0 |
+| numerology _(n<50, not yet interpretable)_ | 34 | 12 | 12.143 | _-0.044_ | _0.965_ | 0 |
+| llm-fewshot _(n<50, not yet interpretable)_ | 38 | 13 | 13.571 | _-0.166_ | _0.8683_ | 0 |
+| moonphase _(n<50, not yet interpretable)_ | 34 | 11 | 12.143 | _-0.351_ | _0.7258_ | 0 |
+| random _(n<50, not yet interpretable)_ | 39 | 12 | 13.929 | _-0.553_ | _0.5806_ | 0 |
+| delta _(n<50, not yet interpretable)_ | 39 | 12 | 13.929 | _-0.553_ | _0.5806_ | 0 |
+| unpopular _(n<50, not yet interpretable)_ | 39 | 11 | 13.929 | _-0.839_ | _0.4015_ | 0 |
+| hot _(n<50, not yet interpretable)_ | 39 | 11 | 13.929 | _-0.839_ | _0.4015_ | 0 |
+| persistent _(n<50, not yet interpretable)_ | 34 | 9 | 12.143 | _-0.964_ | _0.3349_ | 0 |
+| antibalanced _(n<50, not yet interpretable)_ | 34 | 8 | 12.143 | _-1.271_ | _0.2037_ | 0 |
+| contrarian _(n<50, not yet interpretable)_ | 34 | 7 | 12.143 | _-1.578_ | _0.1146_ | 0 |
 
 ## NY Numbers (Pick 3)
 
@@ -56,19 +56,19 @@ Null expectation: 0.3000 matches per prediction.
 
 | Strategy | n | Observed | Expected | z | p | Straights |
 |---|---|---|---|---|---|---|
-| random | 258 | 98 | 77.4 | 2.468 | 0.0136 | 0 |
-| numerology | 226 | 77 | 67.8 | 1.178 | 0.2389 | 1 |
+| random | 260 | 99 | 78.0 | 2.506 | 0.0122 | 0 |
+| numerology | 228 | 77 | 68.4 | 1.096 | 0.273 | 1 |
+| contrarian | 228 | 74 | 68.4 | 0.714 | 0.4754 | 0 |
 | llm-tuned _(n<50, not yet interpretable)_ | 36 | 13 | 10.8 | _0.706_ | _0.4804_ | 0 |
-| contrarian | 226 | 73 | 67.8 | 0.666 | 0.5056 | 0 |
-| llm-fewshot | 253 | 81 | 75.9 | 0.617 | 0.5372 | 0 |
-| highest-frequency | 242 | 73 | 72.6 | 0.049 | 0.9605 | 0 |
-| dreambook | 226 | 66 | 67.8 | -0.23 | 0.8178 | 0 |
-| persistent | 226 | 64 | 67.8 | -0.486 | 0.6266 | 1 |
-| hot | 258 | 72 | 77.4 | -0.647 | 0.5176 | 1 |
-| skiphit | 226 | 62 | 67.8 | -0.742 | 0.4578 | 0 |
-| moonphase | 226 | 60 | 67.8 | -0.999 | 0.318 | 1 |
-| cold | 258 | 69 | 77.4 | -1.006 | 0.3142 | 0 |
-| positional | 258 | 65 | 77.4 | -1.486 | 0.1374 | 0 |
+| llm-fewshot | 255 | 81 | 76.5 | 0.542 | 0.5876 | 0 |
+| highest-frequency | 244 | 74 | 73.2 | 0.099 | 0.9215 | 0 |
+| dreambook | 228 | 67 | 68.4 | -0.178 | 0.8584 | 0 |
+| persistent | 228 | 65 | 68.4 | -0.433 | 0.6648 | 1 |
+| hot | 260 | 73 | 78.0 | -0.597 | 0.5507 | 1 |
+| skiphit | 228 | 63 | 68.4 | -0.688 | 0.4913 | 0 |
+| moonphase | 228 | 62 | 68.4 | -0.816 | 0.4147 | 1 |
+| cold | 260 | 70 | 78.0 | -0.955 | 0.3397 | 0 |
+| positional | 260 | 66 | 78.0 | -1.432 | 0.1521 | 0 |
 
 ## NY Win 4
 
@@ -76,19 +76,19 @@ Null expectation: 0.4000 matches per prediction.
 
 | Strategy | n | Observed | Expected | z | p | Straights |
 |---|---|---|---|---|---|---|
-| positional | 260 | 115 | 104.0 | 1.137 | 0.2555 | 0 |
-| persistent | 228 | 101 | 91.2 | 1.082 | 0.2794 | 0 |
-| cold | 260 | 113 | 104.0 | 0.93 | 0.3522 | 0 |
-| skiphit | 228 | 98 | 91.2 | 0.751 | 0.4529 | 0 |
-| random | 260 | 111 | 104.0 | 0.724 | 0.4694 | 0 |
-| highest-frequency | 244 | 102 | 97.6 | 0.469 | 0.6387 | 0 |
-| numerology | 228 | 95 | 91.2 | 0.419 | 0.6749 | 0 |
-| contrarian | 228 | 89 | 91.2 | -0.243 | 0.8081 | 0 |
+| positional | 261 | 115 | 104.4 | 1.094 | 0.2742 | 0 |
+| persistent | 229 | 101 | 91.6 | 1.035 | 0.3005 | 0 |
+| cold | 261 | 113 | 104.4 | 0.887 | 0.375 | 0 |
+| skiphit | 229 | 98 | 91.6 | 0.705 | 0.4809 | 0 |
+| random | 261 | 111 | 104.4 | 0.681 | 0.4959 | 0 |
+| numerology | 229 | 96 | 91.6 | 0.485 | 0.628 | 0 |
+| highest-frequency | 245 | 102 | 98.0 | 0.426 | 0.6702 | 0 |
+| contrarian | 229 | 89 | 91.6 | -0.286 | 0.7746 | 0 |
 | llm-tuned _(n<50, not yet interpretable)_ | 36 | 12 | 14.4 | _-0.667_ | _0.505_ | 0 |
-| moonphase | 228 | 84 | 91.2 | -0.795 | 0.4268 | 0 |
-| dreambook | 228 | 83 | 91.2 | -0.905 | 0.3654 | 0 |
-| llm-fewshot | 256 | 92 | 102.4 | -1.083 | 0.2787 | 0 |
-| hot | 260 | 87 | 104.0 | -1.757 | 0.0789 | 0 |
+| moonphase | 229 | 85 | 91.6 | -0.727 | 0.4673 | 0 |
+| dreambook | 229 | 83 | 91.6 | -0.947 | 0.3436 | 0 |
+| llm-fewshot | 257 | 92 | 102.8 | -1.123 | 0.2615 | 0 |
+| hot | 261 | 87 | 104.4 | -1.795 | 0.0726 | 0 |
 
 ## Exploit watch
 
