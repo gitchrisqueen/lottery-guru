@@ -14,3 +14,6 @@ finetune_data/
 
 # workflow worktree of the data branch (see .github/scripts/data-branch.sh)
 /state/
+
+# Claude Code worktrees (subagent and --worktree checkouts): local only, never tracked.
+.claude/worktrees/
