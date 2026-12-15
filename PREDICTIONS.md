@@ -1,272 +1,293 @@
 # Lottery Guru — Latest Predictions
 
-### 🎟️ Predictions for 2026-12-14
+### 🎟️ Predictions for 2026-12-15
 
 _These are experiment outputs, not advice. Every arm is expected to score at chance — see the [leaderboard](REPORT.md)._
 
-**Powerball**
+**Mega Millions**
 
 | Strategy | Predicted |
 |---|---|
-| `antibalanced` | `09` `11` `23` `28` `29` + `01` |
-| `balanced` | `04` `22` `29` `37` `50` + `26` |
-| `benford` | `10` `11` `27` `35` `44` + `16` |
-| `birthday` | `01` `02` `10` `18` `29` + `06` |
-| `cold` | `10` `20` `30` `52` `63` + `26` |
-| `contrarian` | `06` `11` `47` `55` `69` + `05` |
-| `delta` | `02` `13` `19` `24` `46` + `05` |
-| `highest-frequency` | `10` `11` `29` `44` `57` + `26` |
-| `hot` | `03` `04` `44` `50` `57` + `03` |
-| `llm-fewshot` | `35` `43` `53` `57` `58` + `04` |
-| `moonphase` | `11` `18` `25` `58` `61` + `11` |
-| `numerology` | `09` `10` `12` `20` `24` + `08` |
-| `persistent` | `13` `21` `23` `32` `66` + `01` |
-| `random` | `37` `38` `55` `60` `62` + `09` |
-| `skiphit` | `06` `19` `33` `47` `51` + `22` |
-| `unpopular` | `44` `50` `57` `61` `62` + `09` |
+| `antibalanced` | `22` `28` `38` `40` `64` + `07` |
+| `balanced` | `05` `08` `19` `60` `65` + `09` |
+| `benford` | `10` `18` `22` `33` `65` + `07` |
+| `birthday` | `02` `05` `13` `24` `30` + `12` |
+| `cold` | `20` `39` `50` `60` `69` + `09` |
+| `contrarian` | `10` `17` `29` `45` `57` + `01` |
+| `delta` | `06` `12` `22` `35` `40` + `14` |
+| `highest-frequency` | `08` `22` `33` `37` `40` + `07` |
+| `hot` | `30` `43` `48` `49` `68` + `12` |
+| `llm-fewshot` | `12` `21` `35` `52` `53` + `15` |
+| `moonphase` | `01` `08` `18` `33` `50` + `14` |
+| `numerology` | `08` `10` `12` `20` `24` + `07` |
+| `persistent` | `01` `09` `37` `38` `39` + `22` |
+| `random` | `23` `37` `42` `46` `54` + `07` |
+| `skiphit` | `19` `33` `41` `42` `44` + `10` |
+| `unpopular` | `32` `33` `37` `40` `64` + `20` |
 
 **NY Numbers (Pick 3) — evening**
 
 | Strategy | Predicted |
 |---|---|
-| `cold` | `8` `1` `0` |
-| `contrarian` | `2` `6` `6` |
-| `dreambook` | `4` `0` `9` |
-| `highest-frequency` | `4` `1` `9` |
+| `cold` | `7` `3` `4` |
+| `contrarian` | `6` `9` `0` |
+| `dreambook` | `2` `4` `4` |
+| `highest-frequency` | `6` `4` `1` |
 | `hot` | `6` `1` `5` |
-| `llm-fewshot` | `8` `9` `4` |
-| `moonphase` | `5` `9` `8` |
-| `numerology` | `1` `1` `1` |
+| `llm-fewshot` | `5` `9` `0` |
+| `moonphase` | `5` `4` `9` |
+| `numerology` | `1` `1` `3` |
 | `persistent` | `4` `3` `3` |
-| `positional` | `4` `6` `4` |
-| `random` | `3` `9` `0` |
-| `skiphit` | `2` `6` `9` |
+| `positional` | `2` `6` `1` |
+| `random` | `6` `6` `1` |
+| `skiphit` | `8` `5` `1` |
 
 **NY Numbers (Pick 3) — midday**
 
 | Strategy | Predicted |
 |---|---|
-| `cold` | `8` `1` `0` |
-| `contrarian` | `5` `4` `6` |
-| `dreambook` | `5` `2` `3` |
-| `highest-frequency` | `2` `4` `3` |
+| `cold` | `3` `7` `4` |
+| `contrarian` | `8` `9` `4` |
+| `dreambook` | `0` `4` `3` |
+| `highest-frequency` | `8` `1` `3` |
 | `hot` | `6` `1` `5` |
-| `llm-fewshot` | `2` `5` `7` |
-| `moonphase` | `9` `9` `2` |
-| `numerology` | `1` `1` `1` |
+| `llm-fewshot` | `1` `5` `7` |
+| `moonphase` | `5` `4` `3` |
+| `numerology` | `1` `1` `3` |
 | `persistent` | `4` `3` `3` |
-| `positional` | `8` `4` `9` |
-| `random` | `1` `4` `1` |
-| `skiphit` | `2` `9` `4` |
+| `positional` | `4` `4` `6` |
+| `random` | `6` `1` `6` |
+| `skiphit` | `8` `5` `1` |
 
 **NY Win 4 — evening**
 
 | Strategy | Predicted |
 |---|---|
-| `cold` | `6` `0` `1` `9` |
-| `contrarian` | `2` `9` `7` `4` |
-| `dreambook` | `5` `2` `3` `5` |
-| `highest-frequency` | `5` `4` `9` `4` |
-| `hot` | `5` `4` `6` `1` |
-| `llm-fewshot` | `3` `2` `2` `9` |
-| `moonphase` | `0` `5` `4` `4` |
-| `numerology` | `1` `1` `1` `5` |
+| `cold` | `5` `4` `3` `7` |
+| `contrarian` | `6` `1` `4` `0` |
+| `dreambook` | `0` `6` `0` `0` |
+| `highest-frequency` | `5` `6` `3` `0` |
+| `hot` | `5` `6` `4` `1` |
+| `llm-fewshot` | `6` `8` `6` `1` |
+| `moonphase` | `6` `6` `0` `2` |
+| `numerology` | `1` `1` `3` `5` |
 | `persistent` | `5` `9` `6` `5` |
-| `positional` | `5` `4` `9` `6` |
-| `random` | `6` `4` `9` `2` |
-| `skiphit` | `2` `7` `4` `4` |
+| `positional` | `5` `4` `8` `0` |
+| `random` | `7` `6` `8` `9` |
+| `skiphit` | `6` `1` `1` `2` |
 
 **NY Win 4 — midday**
 
 | Strategy | Predicted |
 |---|---|
-| `cold` | `6` `0` `1` `9` |
-| `contrarian` | `5` `9` `7` `3` |
-| `dreambook` | `9` `7` `5` `0` |
-| `highest-frequency` | `5` `2` `6` `5` |
+| `cold` | `5` `7` `4` `3` |
+| `contrarian` | `9` `8` `4` `4` |
+| `dreambook` | `1` `8` `3` `6` |
+| `highest-frequency` | `1` `8` `6` `1` |
 | `hot` | `5` `4` `6` `1` |
-| `llm-fewshot` | `5` `2` `7` `5` |
-| `moonphase` | `4` `2` `8` `8` |
-| `numerology` | `1` `1` `1` `5` |
+| `llm-fewshot` | `1` `7` `2` `2` |
+| `moonphase` | `3` `0` `3` `1` |
+| `numerology` | `1` `1` `3` `5` |
 | `persistent` | `5` `9` `6` `5` |
-| `positional` | `1` `4` `5` `4` |
-| `random` | `6` `5` `6` `5` |
-| `skiphit` | `2` `7` `4` `4` |
+| `positional` | `3` `0` `6` `1` |
+| `random` | `8` `6` `9` `6` |
+| `skiphit` | `6` `8` `1` `2` |
 
 **FL Fantasy 5 — evening**
 
 | Strategy | Predicted |
 |---|---|
-| `antibalanced` | `03` `11` `13` `17` `33` |
-| `balanced` | `05` `07` `17` `32` `34` |
-| `benford` | `01` `05` `11` `26` `32` |
-| `birthday` | `02` `03` `04` `06` `29` |
-| `cold` | `01` `13` `15` `16` `28` |
-| `contrarian` | `05` `09` `11` `18` `23` |
-| `delta` | `14` `15` `23` `24` `25` |
-| `highest-frequency` | `01` `04` `05` `11` `26` |
-| `hot` | `04` `15` `27` `31` `33` |
-| `llm-fewshot` | `08` `09` `11` `12` `27` |
-| `moonphase` | `04` `10` `19` `21` `25` |
+| `antibalanced` | `02` `06` `08` `10` `17` |
+| `balanced` | `04` `06` `19` `29` `34` |
+| `benford` | `01` `04` `16` `29` `35` |
+| `birthday` | `05` `10` `11` `12` `16` |
+| `cold` | `05` `15` `23` `24` `34` |
+| `contrarian` | `02` `08` `13` `14` `28` |
+| `delta` | `05` `08` `14` `19` `31` |
+| `highest-frequency` | `05` `10` `12` `14` `34` |
+| `hot` | `06` `12` `20` `30` `34` |
+| `llm-fewshot` | `02` `10` `14` `27` `29` |
+| `moonphase` | `01` `05` `12` `19` `34` |
 | `numerology` | `10` `12` `20` `24` `36` |
 | `persistent` | `05` `14` `22` `26` `29` |
-| `random` | `01` `04` `06` `14` `30` |
-| `skiphit` | `18` `25` `26` `29` `30` |
+| `random` | `04` `12` `18` `21` `23` |
+| `skiphit` | `06` `10` `14` `25` `34` |
 
 **FL Fantasy 5 — midday**
 
 | Strategy | Predicted |
 |---|---|
-| `antibalanced` | `01` `04` `06` `09` `28` |
-| `balanced` | `08` `13` `15` `21` `22` |
-| `benford` | `04` `12` `18` `24` `34` |
-| `birthday` | `01` `03` `23` `27` `29` |
-| `cold` | `01` `15` `17` `19` `25` |
-| `contrarian` | `06` `22` `28` `29` `34` |
-| `delta` | `01` `06` `11` `18` `30` |
-| `highest-frequency` | `01` `04` `06` `28` `29` |
-| `hot` | `04` `06` `14` `18` `34` |
-| `llm-fewshot` | `04` `08` `19` `27` `29` |
-| `moonphase` | `03` `17` `22` `30` `31` |
+| `antibalanced` | `18` `19` `25` `30` `35` |
+| `balanced` | `05` `08` `17` `25` `26` |
+| `benford` | `04` `15` `17` `23` `36` |
+| `birthday` | `06` `12` `16` `26` `30` |
+| `cold` | `03` `10` `23` `30` `33` |
+| `contrarian` | `05` `09` `19` `31` `35` |
+| `delta` | `07` `15` `18` `24` `28` |
+| `highest-frequency` | `15` `17` `26` `30` `35` |
+| `hot` | `15` `17` `24` `27` `31` |
+| `llm-fewshot` | `02` `19` `25` `28` `34` |
+| `moonphase` | `03` `11` `20` `26` `35` |
 | `numerology` | `10` `12` `20` `24` `36` |
 | `persistent` | `05` `14` `22` `26` `29` |
-| `random` | `11` `13` `20` `26` `28` |
-| `skiphit` | `03` `18` `25` `28` `30` |
+| `random` | `17` `21` `30` `32` `36` |
+| `skiphit` | `08` `15` `17` `34` `35` |
+
+**FL Jackpot Triple Play**
+
+| Strategy | Predicted |
+|---|---|
+| `antibalanced` | `27` `32` `36` `37` `42` `45` |
+| `balanced` | `03` `09` `16` `19` `44` `46` |
+| `benford` | `07` `10` `12` `21` `39` `43` |
+| `birthday` | `06` `07` `08` `15` `27` `30` |
+| `cold` | `11` `16` `32` `34` `38` `39` |
+| `contrarian` | `08` `13` `19` `24` `43` `46` |
+| `delta` | `11` `20` `21` `22` `25` `35` |
+| `highest-frequency` | `10` `27` `30` `35` `39` `43` |
+| `hot` | `17` `35` `37` `39` `40` `43` |
+| `llm-fewshot` | `04` `14` `18` `24` `35` `41` |
+| `moonphase` | `01` `03` `13` `15` `34` `41` |
+| `numerology` | `10` `12` `20` `24` `30` `36` |
+| `persistent` | `01` `04` `10` `18` `21` `29` |
+| `random` | `04` `10` `13` `26` `35` `44` |
+| `skiphit` | `02` `08` `14` `32` `34` `39` |
+| `unpopular` | `27` `30` `35` `41` `43` `45` |
 
 **FL Pick 2 — evening**
 
 | Strategy | Predicted |
 |---|---|
-| `cold` | `4` `1` |
-| `contrarian` | `0` `3` |
-| `dreambook` | `3` `1` |
-| `highest-frequency` | `3` `1` |
-| `hot` | `3` `1` |
-| `llm-fewshot` | `3` `9` |
-| `moonphase` | `9` `3` |
+| `cold` | `7` `2` |
+| `contrarian` | `9` `7` |
+| `dreambook` | `8` `7` |
+| `highest-frequency` | `8` `7` |
+| `hot` | `9` `4` |
+| `llm-fewshot` | `2` `3` |
+| `moonphase` | `6` `7` |
 | `numerology` | `1` `1` |
 | `persistent` | `8` `1` |
-| `positional` | `1` `1` |
-| `random` | `5` `5` |
-| `skiphit` | `5` `3` |
+| `positional` | `4` `6` |
+| `random` | `5` `6` |
+| `skiphit` | `7` `4` |
 
 **FL Pick 2 — midday**
 
 | Strategy | Predicted |
 |---|---|
-| `cold` | `0` `5` |
-| `contrarian` | `8` `3` |
-| `dreambook` | `3` `6` |
-| `highest-frequency` | `8` `0` |
-| `hot` | `8` `0` |
-| `llm-fewshot` | `1` `2` |
-| `moonphase` | `5` `2` |
+| `cold` | `0` `8` |
+| `contrarian` | `1` `0` |
+| `dreambook` | `1` `8` |
+| `highest-frequency` | `1` `8` |
+| `hot` | `2` `3` |
+| `llm-fewshot` | `6` `4` |
+| `moonphase` | `5` `3` |
 | `numerology` | `1` `1` |
 | `persistent` | `8` `1` |
-| `positional` | `5` `6` |
-| `random` | `7` `3` |
-| `skiphit` | `3` `0` |
+| `positional` | `7` `8` |
+| `random` | `2` `4` |
+| `skiphit` | `6` `4` |
 
 **FL Pick 3 — evening**
 
 | Strategy | Predicted |
 |---|---|
-| `cold` | `0` `8` `7` |
-| `contrarian` | `3` `1` `4` |
-| `dreambook` | `0` `2` `4` |
-| `highest-frequency` | `9` `8` `4` |
-| `hot` | `9` `6` `4` |
-| `llm-fewshot` | `4` `8` `0` |
-| `moonphase` | `2` `8` `2` |
+| `cold` | `3` `1` `7` |
+| `contrarian` | `4` `2` `6` |
+| `dreambook` | `4` `9` `4` |
+| `highest-frequency` | `4` `9` `2` |
+| `hot` | `6` `5` `1` |
+| `llm-fewshot` | `9` `4` `6` |
+| `moonphase` | `0` `6` `0` |
 | `numerology` | `1` `1` `1` |
 | `persistent` | `8` `6` `4` |
-| `positional` | `9` `6` `5` |
-| `random` | `6` `2` `6` |
-| `skiphit` | `1` `4` `8` |
+| `positional` | `2` `0` `8` |
+| `random` | `5` `9` `2` |
+| `skiphit` | `0` `9` `2` |
 
 **FL Pick 3 — midday**
 
 | Strategy | Predicted |
 |---|---|
-| `cold` | `2` `4` `9` |
-| `contrarian` | `0` `0` `8` |
-| `dreambook` | `2` `3` `6` |
-| `highest-frequency` | `8` `1` `9` |
-| `hot` | `8` `1` `9` |
-| `llm-fewshot` | `8` `7` `5` |
-| `moonphase` | `9` `6` `9` |
+| `cold` | `1` `8` `7` |
+| `contrarian` | `3` `8` `3` |
+| `dreambook` | `0` `0` `1` |
+| `highest-frequency` | `1` `8` `8` |
+| `hot` | `6` `5` `8` |
+| `llm-fewshot` | `1` `5` `9` |
+| `moonphase` | `6` `2` `8` |
 | `numerology` | `1` `1` `1` |
 | `persistent` | `8` `6` `4` |
-| `positional` | `6` `1` `3` |
-| `random` | `2` `1` `3` |
-| `skiphit` | `8` `6` `0` |
+| `positional` | `1` `3` `5` |
+| `random` | `4` `8` `8` |
+| `skiphit` | `0` `0` `9` |
 
 **FL Pick 4 — evening**
 
 | Strategy | Predicted |
 |---|---|
-| `cold` | `3` `1` `9` `6` |
-| `contrarian` | `4` `6` `3` `3` |
-| `dreambook` | `9` `6` `6` `7` |
-| `highest-frequency` | `9` `7` `6` `6` |
-| `hot` | `9` `4` `3` `6` |
-| `llm-fewshot` | `9` `7` `0` `6` |
-| `moonphase` | `0` `7` `5` `8` |
+| `cold` | `2` `6` `4` `3` |
+| `contrarian` | `2` `4` `0` `5` |
+| `dreambook` | `0` `4` `2` `5` |
+| `highest-frequency` | `2` `1` `1` `5` |
+| `hot` | `6` `1` `4` `9` |
+| `llm-fewshot` | `8` `3` `0` `7` |
+| `moonphase` | `6` `1` `9` `7` |
 | `numerology` | `1` `1` `1` `5` |
 | `persistent` | `2` `4` `6` `5` |
-| `positional` | `1` `8` `6` `6` |
-| `random` | `5` `5` `7` `1` |
-| `skiphit` | `2` `5` `1` `6` |
+| `positional` | `0` `7` `2` `7` |
+| `random` | `3` `2` `5` `4` |
+| `skiphit` | `5` `6` `1` `8` |
 
 **FL Pick 4 — midday**
 
 | Strategy | Predicted |
 |---|---|
-| `cold` | `3` `9` `7` `1` |
-| `contrarian` | `7` `8` `7` `2` |
-| `dreambook` | `1` `8` `3` `3` |
-| `highest-frequency` | `1` `8` `1` `5` |
-| `hot` | `1` `7` `0` `5` |
-| `llm-fewshot` | `6` `5` `1` `5` |
-| `moonphase` | `0` `6` `2` `8` |
+| `cold` | `4` `3` `7` `9` |
+| `contrarian` | `3` `5` `9` `1` |
+| `dreambook` | `7` `4` `2` `9` |
+| `highest-frequency` | `1` `4` `9` `3` |
+| `hot` | `9` `8` `6` `3` |
+| `llm-fewshot` | `1` `4` `9` `3` |
+| `moonphase` | `6` `8` `3` `3` |
 | `numerology` | `1` `1` `1` `5` |
 | `persistent` | `2` `4` `6` `5` |
-| `positional` | `0` `2` `5` `5` |
-| `random` | `8` `9` `2` `2` |
-| `skiphit` | `0` `2` `8` `0` |
+| `positional` | `1` `9` `3` `8` |
+| `random` | `9` `0` `7` `8` |
+| `skiphit` | `0` `5` `9` `9` |
 
 **FL Pick 5 — evening**
 
 | Strategy | Predicted |
 |---|---|
-| `cold` | `1` `4` `5` `6` `9` |
-| `contrarian` | `2` `6` `4` `2` `1` |
-| `dreambook` | `1` `7` `1` `9` `2` |
-| `highest-frequency` | `2` `7` `1` `6` `4` |
-| `hot` | `2` `9` `1` `6` `7` |
-| `llm-fewshot` | `2` `7` `9` `7` `7` |
-| `moonphase` | `8` `4` `0` `8` `5` |
+| `cold` | `4` `7` `9` `1` `2` |
+| `contrarian` | `6` `6` `4` `8` `8` |
+| `dreambook` | `9` `6` `6` `7` `5` |
+| `highest-frequency` | `6` `6` `4` `7` `8` |
+| `hot` | `7` `6` `4` `3` `0` |
+| `llm-fewshot` | `6` `3` `8` `4` `8` |
+| `moonphase` | `3` `8` `0` `0` `3` |
 | `numerology` | `1` `1` `1` `5` `4` |
 | `persistent` | `5` `1` `6` `4` `4` |
-| `positional` | `2` `2` `1` `8` `3` |
-| `random` | `7` `3` `2` `6` `3` |
-| `skiphit` | `6` `6` `5` `7` `0` |
+| `positional` | `9` `9` `4` `7` `7` |
+| `random` | `6` `6` `1` `2` `8` |
+| `skiphit` | `6` `6` `4` `9` `0` |
 
 **FL Pick 5 — midday**
 
 | Strategy | Predicted |
 |---|---|
-| `cold` | `0` `6` `3` `7` `4` |
-| `contrarian` | `5` `4` `1` `9` `5` |
-| `dreambook` | `2` `0` `5` `3` `3` |
-| `highest-frequency` | `4` `6` `1` `7` `4` |
-| `hot` | `4` `7` `9` `1` `3` |
-| `llm-fewshot` | `6` `2` `1` `7` `0` |
-| `moonphase` | `8` `3` `0` `7` `5` |
+| `cold` | `1` `2` `7` `0` `3` |
+| `contrarian` | `2` `1` `2` `3` `7` |
+| `dreambook` | `1` `8` `3` `6` `2` |
+| `highest-frequency` | `1` `1` `1` `5` `4` |
+| `hot` | `1` `0` `3` `7` `8` |
+| `llm-fewshot` | `9` `7` `0` `8` `6` |
+| `moonphase` | `9` `7` `6` `3` `1` |
 | `numerology` | `1` `1` `1` `5` `4` |
 | `persistent` | `5` `1` `6` `4` `4` |
-| `positional` | `2` `0` `2` `4` `3` |
-| `random` | `0` `9` `6` `8` `4` |
-| `skiphit` | `4` `6` `7` `6` `8` |
+| `positional` | `9` `8` `1` `0` `6` |
+| `random` | `8` `8` `1` `4` `2` |
+| `skiphit` | `1` `5` `8` `5` `8` |
 
-<sub>Updated 2026-12-14 10:33 UTC</sub>
+<sub>Updated 2026-12-15 10:32 UTC</sub>
