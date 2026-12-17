@@ -1,0 +1,970 @@
+[
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "random",
+  "numbers": [
+   3,
+   7,
+   19,
+   37,
+   53
+  ],
+  "special": 10,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "hot",
+  "numbers": [
+   3,
+   4,
+   16,
+   44,
+   55
+  ],
+  "special": 3,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "cold",
+  "numbers": [
+   10,
+   20,
+   30,
+   52,
+   63
+  ],
+  "special": 26,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "delta",
+  "numbers": [
+   20,
+   29,
+   31,
+   37,
+   57
+  ],
+  "special": 9,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "unpopular",
+  "numbers": [
+   45,
+   53,
+   56,
+   57,
+   64
+  ],
+  "special": 10,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "contrarian",
+  "numbers": [
+   33,
+   46,
+   51,
+   55,
+   60
+  ],
+  "special": 5,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "birthday",
+  "numbers": [
+   4,
+   7,
+   10,
+   14,
+   19
+  ],
+  "special": 1,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "balanced",
+  "numbers": [
+   6,
+   28,
+   35,
+   42,
+   55
+  ],
+  "special": 18,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 1,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "antibalanced",
+  "numbers": [
+   8,
+   24,
+   40,
+   54,
+   62
+  ],
+  "special": 14,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "skiphit",
+  "numbers": [
+   1,
+   2,
+   6,
+   54,
+   55
+  ],
+  "special": 22,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 1,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "benford",
+  "numbers": [
+   14,
+   21,
+   37,
+   40,
+   58
+  ],
+  "special": 16,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 0,
+   "special_hit": 1,
+   "straight": 0
+  }
+ },
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "persistent",
+  "numbers": [
+   13,
+   21,
+   23,
+   32,
+   66
+  ],
+  "special": 1,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "moonphase",
+  "numbers": [
+   3,
+   17,
+   37,
+   41,
+   52
+  ],
+  "special": 24,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "numerology",
+  "numbers": [
+   2,
+   10,
+   12,
+   20,
+   24
+  ],
+  "special": 1,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 1,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "llm-fewshot",
+  "numbers": [
+   10,
+   12,
+   14,
+   20,
+   52
+  ],
+  "special": 10,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 1,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "powerball",
+  "draw_time": "main",
+  "strategy": "highest-frequency",
+  "numbers": [
+   10,
+   20,
+   37,
+   52,
+   55
+  ],
+  "special": 10,
+  "actual_numbers": [
+   1,
+   12,
+   15,
+   28,
+   67
+  ],
+  "actual_special": 16,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_numbers",
+  "draw_time": "evening",
+  "strategy": "random",
+  "numbers": [
+   2,
+   6,
+   0
+  ],
+  "special": null,
+  "actual_numbers": [
+   1,
+   2,
+   1
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_numbers",
+  "draw_time": "evening",
+  "strategy": "hot",
+  "numbers": [
+   6,
+   1,
+   5
+  ],
+  "special": null,
+  "actual_numbers": [
+   1,
+   2,
+   1
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_numbers",
+  "draw_time": "evening",
+  "strategy": "cold",
+  "numbers": [
+   3,
+   4,
+   2
+  ],
+  "special": null,
+  "actual_numbers": [
+   1,
+   2,
+   1
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_numbers",
+  "draw_time": "evening",
+  "strategy": "positional",
+  "numbers": [
+   0,
+   9,
+   6
+  ],
+  "special": null,
+  "actual_numbers": [
+   1,
+   2,
+   1
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_numbers",
+  "draw_time": "evening",
+  "strategy": "contrarian",
+  "numbers": [
+   9,
+   9,
+   0
+  ],
+  "special": null,
+  "actual_numbers": [
+   1,
+   2,
+   1
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_numbers",
+  "draw_time": "evening",
+  "strategy": "skiphit",
+  "numbers": [
+   9,
+   9,
+   0
+  ],
+  "special": null,
+  "actual_numbers": [
+   1,
+   2,
+   1
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_numbers",
+  "draw_time": "evening",
+  "strategy": "persistent",
+  "numbers": [
+   4,
+   3,
+   3
+  ],
+  "special": null,
+  "actual_numbers": [
+   1,
+   2,
+   1
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_numbers",
+  "draw_time": "evening",
+  "strategy": "moonphase",
+  "numbers": [
+   9,
+   6,
+   4
+  ],
+  "special": null,
+  "actual_numbers": [
+   1,
+   2,
+   1
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_numbers",
+  "draw_time": "evening",
+  "strategy": "numerology",
+  "numbers": [
+   1,
+   1,
+   4
+  ],
+  "special": null,
+  "actual_numbers": [
+   1,
+   2,
+   1
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 1,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_numbers",
+  "draw_time": "evening",
+  "strategy": "dreambook",
+  "numbers": [
+   4,
+   7,
+   3
+  ],
+  "special": null,
+  "actual_numbers": [
+   1,
+   2,
+   1
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_numbers",
+  "draw_time": "evening",
+  "strategy": "llm-fewshot",
+  "numbers": [
+   5,
+   8,
+   7
+  ],
+  "special": null,
+  "actual_numbers": [
+   1,
+   2,
+   1
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_numbers",
+  "draw_time": "evening",
+  "strategy": "highest-frequency",
+  "numbers": [
+   9,
+   9,
+   0
+  ],
+  "special": null,
+  "actual_numbers": [
+   1,
+   2,
+   1
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_win4",
+  "draw_time": "midday",
+  "strategy": "random",
+  "numbers": [
+   2,
+   6,
+   1,
+   4
+  ],
+  "special": null,
+  "actual_numbers": [
+   6,
+   4,
+   9,
+   3
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_win4",
+  "draw_time": "midday",
+  "strategy": "hot",
+  "numbers": [
+   5,
+   6,
+   4,
+   1
+  ],
+  "special": null,
+  "actual_numbers": [
+   6,
+   4,
+   9,
+   3
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_win4",
+  "draw_time": "midday",
+  "strategy": "cold",
+  "numbers": [
+   5,
+   4,
+   3,
+   6
+  ],
+  "special": null,
+  "actual_numbers": [
+   6,
+   4,
+   9,
+   3
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 1,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_win4",
+  "draw_time": "midday",
+  "strategy": "positional",
+  "numbers": [
+   4,
+   3,
+   4,
+   0
+  ],
+  "special": null,
+  "actual_numbers": [
+   6,
+   4,
+   9,
+   3
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_win4",
+  "draw_time": "midday",
+  "strategy": "contrarian",
+  "numbers": [
+   8,
+   8,
+   1,
+   7
+  ],
+  "special": null,
+  "actual_numbers": [
+   6,
+   4,
+   9,
+   3
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_win4",
+  "draw_time": "midday",
+  "strategy": "skiphit",
+  "numbers": [
+   8,
+   1,
+   1,
+   7
+  ],
+  "special": null,
+  "actual_numbers": [
+   6,
+   4,
+   9,
+   3
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_win4",
+  "draw_time": "midday",
+  "strategy": "persistent",
+  "numbers": [
+   5,
+   9,
+   6,
+   5
+  ],
+  "special": null,
+  "actual_numbers": [
+   6,
+   4,
+   9,
+   3
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_win4",
+  "draw_time": "midday",
+  "strategy": "moonphase",
+  "numbers": [
+   4,
+   3,
+   6,
+   8
+  ],
+  "special": null,
+  "actual_numbers": [
+   6,
+   4,
+   9,
+   3
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_win4",
+  "draw_time": "midday",
+  "strategy": "numerology",
+  "numbers": [
+   1,
+   1,
+   4,
+   5
+  ],
+  "special": null,
+  "actual_numbers": [
+   6,
+   4,
+   9,
+   3
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_win4",
+  "draw_time": "midday",
+  "strategy": "dreambook",
+  "numbers": [
+   5,
+   2,
+   3,
+   5
+  ],
+  "special": null,
+  "actual_numbers": [
+   6,
+   4,
+   9,
+   3
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_win4",
+  "draw_time": "midday",
+  "strategy": "llm-fewshot",
+  "numbers": [
+   3,
+   2,
+   8,
+   8
+  ],
+  "special": null,
+  "actual_numbers": [
+   6,
+   4,
+   9,
+   3
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ },
+ {
+  "game": "ny_win4",
+  "draw_time": "midday",
+  "strategy": "highest-frequency",
+  "numbers": [
+   5,
+   6,
+   4,
+   5
+  ],
+  "special": null,
+  "actual_numbers": [
+   6,
+   4,
+   9,
+   3
+  ],
+  "actual_special": null,
+  "score": {
+   "matches": 0,
+   "special_hit": 0,
+   "straight": 0
+  }
+ }
+]
