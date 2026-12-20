@@ -21,8 +21,12 @@ STATE_PATHS=(data REPORT.md PREDICTIONS.md)
 # actions/checkout clones with a narrow refspec, so name the tracking ref.
 REFSPEC="+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"
 
-git config --global user.name "lottery-guru-bot"
-git config --global user.email "actions@users.noreply.github.com"
+# Identity for this script's own git calls only. Never `git config --global`:
+# on a developer or agent host that rewrites every repo's commit identity.
+export GIT_AUTHOR_NAME="lottery-guru-bot"
+export GIT_AUTHOR_EMAIL="actions@users.noreply.github.com"
+export GIT_COMMITTER_NAME="lottery-guru-bot"
+export GIT_COMMITTER_EMAIL="actions@users.noreply.github.com"
 
 setup() {
   if git fetch --quiet origin "$REFSPEC"; then
