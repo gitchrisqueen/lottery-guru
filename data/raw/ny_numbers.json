@@ -59728,5 +59728,45 @@
    3
   ],
   "special": null
+ },
+ {
+  "date": "2026-12-20",
+  "draw_time": "evening",
+  "numbers": [
+   6,
+   6,
+   5
+  ],
+  "special": null
+ },
+ {
+  "date": "2026-12-20",
+  "draw_time": "midday",
+  "numbers": [
+   8,
+   1,
+   7
+  ],
+  "special": null
+ },
+ {
+  "date": "2026-12-21",
+  "draw_time": "evening",
+  "numbers": [
+   2,
+   3,
+   0
+  ],
+  "special": null
+ },
+ {
+  "date": "2026-12-21",
+  "draw_time": "midday",
+  "numbers": [
+   5,
+   9,
+   7
+  ],
+  "special": null
  }
 ]
