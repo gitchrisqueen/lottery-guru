@@ -59788,5 +59788,25 @@
    5
   ],
   "special": null
+ },
+ {
+  "date": "2026-12-23",
+  "draw_time": "evening",
+  "numbers": [
+   7,
+   0,
+   7
+  ],
+  "special": null
+ },
+ {
+  "date": "2026-12-23",
+  "draw_time": "midday",
+  "numbers": [
+   3,
+   0,
+   4
+  ],
+  "special": null
  }
 ]
