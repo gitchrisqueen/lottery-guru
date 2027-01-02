@@ -65811,5 +65811,49 @@
    1
   ],
   "special": null
+ },
+ {
+  "date": "2026-12-31",
+  "draw_time": "evening",
+  "numbers": [
+   1,
+   4,
+   9,
+   8
+  ],
+  "special": null
+ },
+ {
+  "date": "2026-12-31",
+  "draw_time": "midday",
+  "numbers": [
+   7,
+   4,
+   7,
+   5
+  ],
+  "special": null
+ },
+ {
+  "date": "2027-01-01",
+  "draw_time": "evening",
+  "numbers": [
+   7,
+   8,
+   1,
+   1
+  ],
+  "special": null
+ },
+ {
+  "date": "2027-01-01",
+  "draw_time": "midday",
+  "numbers": [
+   3,
+   4,
+   5,
+   0
+  ],
+  "special": null
  }
 ]
